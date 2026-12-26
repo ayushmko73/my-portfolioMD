@@ -10,3 +10,4 @@ Outside of building software, I write coming-of-age and philosophical books, and
 
 ---
 [← Back to README](./README.md) | [Next: Education →](./education.md)
+---

@@ -23,6 +23,3 @@
 - **Portfolio:** [Click HERE!](https://portfolioayush.edgeone.dev)
 - **Linkedin:** [Click HERE!](https://www.linkedin.com/in/ayush-maurya23/)
 - **Content:** `@AyushM_FinTech` · `@Kaga.zlab`
-
----
-*Created for Challenge 1 – Build Your Developer Portfolio Using Git & GitHub.*
